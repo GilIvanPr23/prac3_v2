@@ -1,0 +1,3 @@
+﻿  prac3_v2.cpp
+C:\Users\markt\OneDrive\Рабочий стол\ucheba\prac3_v2\prac3_v2.cpp(21,41): warning C4244: return: преобразование "double" в "float", возможна потеря данных
+  prac3_v2.vcxproj -> C:\Users\markt\OneDrive\Рабочий стол\ucheba\prac3_v2\x64\Debug\prac3_v2.exe
